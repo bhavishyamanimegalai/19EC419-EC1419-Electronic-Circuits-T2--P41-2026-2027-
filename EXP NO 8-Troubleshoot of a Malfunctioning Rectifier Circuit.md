@@ -5,9 +5,8 @@
 <img width="661" height="592" alt="image" src="https://github.com/user-attachments/assets/e09e8377-c841-434f-a6e6-27394cb075ce" />
 <img width="643" height="150" alt="image" src="https://github.com/user-attachments/assets/20f3fa20-64ed-4f77-bd24-223155f63f1d" />
 
-
-## tabulation
-
 ## attach graph sheet
+<img width="1027" height="1600" alt="image" src="https://github.com/user-attachments/assets/d70d9f31-167a-42df-8211-3a0a6ccc360c" />
 
 ## result
+<img width="1033" height="1316" alt="image" src="https://github.com/user-attachments/assets/2c5509c2-620b-45be-ae9d-73187338c636" />
