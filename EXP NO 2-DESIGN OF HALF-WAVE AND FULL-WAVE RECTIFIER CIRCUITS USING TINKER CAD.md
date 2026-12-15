@@ -8,9 +8,7 @@
 
 
 ## tinker cad circuit diagram
+<img width="924" height="1600" alt="image" src="https://github.com/user-attachments/assets/0676df6f-5a78-4e48-b5f8-5cea6f7a3721" />
+<img width="862" height="1599" alt="image" src="https://github.com/user-attachments/assets/1e2b485c-0e1f-48fe-a1c5-a89166e357e2" />
 
-## ripple factor calculation
 
-## output graph
-
-## result
