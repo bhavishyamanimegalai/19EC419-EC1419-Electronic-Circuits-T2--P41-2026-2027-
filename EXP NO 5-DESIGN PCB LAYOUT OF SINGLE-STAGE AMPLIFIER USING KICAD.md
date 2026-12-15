@@ -7,9 +7,11 @@
 <img width="667" height="617" alt="image" src="https://github.com/user-attachments/assets/2ab72d77-7ba5-4b76-b175-344b0649a177" />
 <img width="622" height="172" alt="image" src="https://github.com/user-attachments/assets/d4958804-9629-445e-8652-f26394783512" />
 
+<img width="1080" height="1583" alt="image" src="https://github.com/user-attachments/assets/7819d7e0-8c92-468f-a9cc-1b7f0f4d0e79" />
 
 ## Kicad circuit diagram
+<img width="942" height="1600" alt="image" src="https://github.com/user-attachments/assets/b43a434c-4e63-488b-8da7-98a6dc23facd" />
 
-## output waveform
 
 ## result
+<img width="1600" height="1137" alt="image" src="https://github.com/user-attachments/assets/abc654f1-75e5-44e8-be1b-c148149a1ada" />
