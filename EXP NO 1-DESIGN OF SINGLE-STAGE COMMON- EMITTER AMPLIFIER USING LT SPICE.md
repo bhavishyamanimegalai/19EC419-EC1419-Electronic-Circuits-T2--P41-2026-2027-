@@ -1,20 +1,7 @@
-# Electronic-Circuits-EC1419
-
-<img width="686" height="718" alt="image" src="https://github.com/user-attachments/assets/17c40c51-e446-40dc-ae5e-529c6488707e" />
-<img width="652" height="132" alt="image" src="https://github.com/user-attachments/assets/1bae20ca-6142-485d-a594-d015bb0c075f" />
-<img width="613" height="597" alt="image" src="https://github.com/user-attachments/assets/a8320c1d-4850-4b87-a333-ff4f92c202e0" />
-<img width="480" height="432" alt="image" src="https://github.com/user-attachments/assets/c7e9136a-efb3-41a5-bcc3-33e9946c73a6" />
-<img width="533" height="493" alt="image" src="https://github.com/user-attachments/assets/1242f318-f5f7-4983-b111-6d87e7208562" />
-<img width="717" height="572" alt="image" src="https://github.com/user-attachments/assets/b5d68b8a-ef96-4b66-8478-b135403fd865" />
-<img width="586" height="707" alt="image" src="https://github.com/user-attachments/assets/43bc2a1b-6216-48b5-aaf3-857c36eb2586" />
-<img width="632" height="687" alt="image" src="https://github.com/user-attachments/assets/d7f34879-1ed5-46ef-ae94-63f0fe49acc2" />
-<img width="670" height="212" alt="image" src="https://github.com/user-attachments/assets/bc13bd31-7d40-4d98-93b6-75e3acce59f1" />
-
-
-## circuit diagram
-
-## graph
-
-## calculation
-
-## result
+<img width="1027" height="1585" alt="image" src="https://github.com/user-attachments/assets/5a390e8e-232c-4ac3-b01b-6ab76d8211f4" />
+<img width="1029" height="1502" alt="image" src="https://github.com/user-attachments/assets/bec102a1-dc53-4810-82a9-85ae5bf23b2c" />
+<img width="1062" height="1600" alt="image" src="https://github.com/user-attachments/assets/b75c0a95-c64d-46e6-89f3-1ebbe252fd72" />
+<img width="933" height="1600" alt="image" src="https://github.com/user-attachments/assets/de8ed535-c0e4-4cf6-b8ee-a122dceef90d" />
+<img width="1074" height="1600" alt="image" src="https://github.com/user-attachments/assets/faab15a7-c621-4b69-ab88-05bd908b2d6b" />
+<img width="1000" height="1600" alt="image" src="https://github.com/user-attachments/assets/eb1eea30-0e26-4170-9a6d-faf8468a129a" />
+<img width="1018" height="1599" alt="image" src="https://github.com/user-attachments/assets/c6385ec3-7f80-4f86-9818-b2cbcfcd2c48" />
