@@ -19,13 +19,14 @@
 <img width="707" height="473" alt="image" src="https://github.com/user-attachments/assets/cd04ef29-8f94-4be4-900f-29fd43d1932d" />
 
 
-## LT spice circuit diagram
+<img width="968" height="1600" alt="image" src="https://github.com/user-attachments/assets/e91fcd7b-cda5-4c3f-bc47-f8dadda1ede5" />
 
 
 ## LT spice output graph
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/56019f23-d4a9-4f5f-b182-780433d70c84" />
 
-## Tabulation
 
-## calculation
+
 
 ## result
+<img width="1600" height="788" alt="image" src="https://github.com/user-attachments/assets/ea655413-b846-4edd-ab19-d981d0acde91" />
